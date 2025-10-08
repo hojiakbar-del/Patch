@@ -1,0 +1,10 @@
+{
+  "default": {
+    "max_sockets": 64,
+    "socket_bonus": {
+      "type": "flat",
+      "value": 1.0
+    },
+    "weight": 1.0
+  }
+}
